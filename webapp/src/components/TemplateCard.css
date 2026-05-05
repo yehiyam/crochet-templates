@@ -1,0 +1,124 @@
+.template-card {
+  margin-bottom: 18px;
+}
+
+.template-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.template-card-title {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.template-card-title .small { font-size: 12px; }
+
+.template-card-settings {
+  background: #fdf3f7;
+  border-radius: 12px;
+  padding: 12px;
+  margin-bottom: 12px;
+}
+
+.template-card-body {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(220px, 1fr);
+  gap: 18px;
+  align-items: start;
+}
+
+@media (max-width: 720px) {
+  .template-card-body {
+    grid-template-columns: 1fr;
+  }
+}
+
+.template-preview {
+  background: transparent;
+  border-radius: 12px;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: stretch;
+}
+
+.template-preview-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding: 0 4px;
+}
+
+.zoom-hint {
+  font-size: 11px;
+}
+
+.preview-canvas-wrap {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.preview-canvas {
+  display: block;
+}
+
+.template-side {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.palette-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  max-height: 320px;
+  overflow: auto;
+}
+
+.palette-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 8px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.1s ease;
+}
+
+.palette-item:hover { background: #fdf3f7; }
+.palette-item.highlighted { background: var(--accent-soft); }
+
+.swatch {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  font-weight: 700;
+  border: 1px solid var(--border);
+  flex-shrink: 0;
+}
+
+.palette-meta {
+  display: flex;
+  flex-direction: column;
+}
+
+.error {
+  color: #b00020;
+  font-weight: 600;
+}

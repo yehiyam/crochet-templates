@@ -1,0 +1,17 @@
+.install-button {
+  white-space: nowrap;
+}
+
+.install-tip {
+  position: absolute;
+  right: 20px;
+  margin-top: 8px;
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 12px 14px;
+  box-shadow: var(--shadow);
+  max-width: 320px;
+  font-size: 14px;
+  z-index: 10;
+}

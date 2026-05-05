@@ -1,0 +1,64 @@
+.zoom-controls {
+  display: inline-flex;
+  align-items: stretch;
+  border: 1.5px solid var(--accent-soft);
+  border-radius: 999px;
+  overflow: hidden;
+  background: white;
+}
+
+.zoom-btn {
+  background: transparent;
+  border: none;
+  padding: 4px 12px;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--ink-soft);
+  min-width: 36px;
+  cursor: pointer;
+  transition: background 0.1s ease, color 0.1s ease;
+}
+
+.zoom-btn.label {
+  font-size: 13px;
+  font-weight: 600;
+  min-width: 56px;
+  border-left: 1px solid var(--border);
+  border-right: 1px solid var(--border);
+}
+
+.zoom-btn.active {
+  background: var(--accent-soft);
+  color: var(--ink);
+}
+
+.zoom-btn:not(:disabled):hover {
+  background: var(--accent-soft);
+  color: var(--ink);
+}
+
+.zoom-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.zoom-scroll-area {
+  width: 100%;
+  max-height: 70vh;
+  overflow: auto;
+  background: #fafafa;
+  border-radius: 12px;
+  /* Permit native pinch-zoom on touch devices in addition to our explicit controls. */
+  touch-action: pinch-zoom pan-x pan-y;
+  display: block;
+}
+
+.zoom-scroll-area > canvas {
+  display: block;
+  margin: 8px;
+  /* Without this, the explicit width set by zoom levels (e.g. 5664px) gets
+     squashed back to the parent's content width and 200%/400% become no-ops. */
+  flex-shrink: 0;
+  /* Keep solid cells crisp when zoomed up. */
+  image-rendering: -webkit-optimize-contrast;
+}

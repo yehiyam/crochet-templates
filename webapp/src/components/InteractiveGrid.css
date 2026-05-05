@@ -1,0 +1,6 @@
+.interactive-canvas {
+  cursor: pointer;
+  /* Allow scroll/pinch within parent on touch, but our cell-click stays a tap. */
+  touch-action: pinch-zoom pan-x pan-y;
+  display: block;
+}

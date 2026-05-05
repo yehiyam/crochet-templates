@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="12" fill="#fff7f9"/>
+  <g shape-rendering="crispEdges">
+    <rect x="10" y="10" width="11" height="11" fill="#e85a8a"/>
+    <rect x="22" y="10" width="11" height="11" fill="#f7c8d0"/>
+    <rect x="34" y="10" width="11" height="11" fill="#e85a8a"/>
+    <rect x="46" y="10" width="8" height="11" fill="#f7c8d0"/>
+    <rect x="10" y="22" width="11" height="11" fill="#f7c8d0"/>
+    <rect x="22" y="22" width="11" height="11" fill="#e85a8a"/>
+    <rect x="34" y="22" width="11" height="11" fill="#f7c8d0"/>
+    <rect x="46" y="22" width="8" height="11" fill="#e85a8a"/>
+    <rect x="10" y="34" width="11" height="11" fill="#e85a8a"/>
+    <rect x="22" y="34" width="11" height="11" fill="#f7c8d0"/>
+    <rect x="34" y="34" width="11" height="11" fill="#e85a8a"/>
+    <rect x="46" y="34" width="8" height="11" fill="#f7c8d0"/>
+    <rect x="10" y="46" width="11" height="8" fill="#f7c8d0"/>
+    <rect x="22" y="46" width="11" height="8" fill="#e85a8a"/>
+    <rect x="34" y="46" width="11" height="8" fill="#f7c8d0"/>
+    <rect x="46" y="46" width="8" height="8" fill="#e85a8a"/>
+  </g>
+  <path d="M10 10 H54 V54 H10 Z" fill="none" stroke="#2a1c24" stroke-width="1.5"/>
+</svg>

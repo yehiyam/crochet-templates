@@ -1,0 +1,31 @@
+# Source images and generated outputs are personal and shouldn't go into the public repo.
+*.JPG
+*.jpg
+*.JPEG
+*.jpeg
+normalized/
+
+# Node / Vite build artifacts
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+.vite/
+**/.vite/
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local env
+.env
+.env.*
+
+# Smoke test / temp files I leave behind during development
+smoke-out*/
+smoke-test*.js
+smoke-zoom*/
+smoke-zoom*.js
+pwa-*.js

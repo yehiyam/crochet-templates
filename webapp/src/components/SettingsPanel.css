@@ -1,0 +1,58 @@
+.settings {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.settings.compact { gap: 10px; }
+
+.settings h3 {
+  margin: 0 0 4px;
+  font-size: 16px;
+  color: var(--ink);
+}
+
+.setting {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.setting input[type="range"] {
+  width: 100%;
+  accent-color: var(--accent);
+}
+
+.setting.checkbox {
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+}
+
+.setting .small {
+  font-size: 12px;
+}
+
+.mode-toggle .mode-buttons {
+  display: inline-flex;
+  border: 1.5px solid var(--accent-soft);
+  border-radius: 999px;
+  overflow: hidden;
+  background: white;
+  margin-top: 4px;
+}
+.mode-button {
+  background: transparent;
+  border: none;
+  padding: 6px 14px;
+  font-weight: 600;
+  color: var(--ink-soft);
+  transition: background 0.1s ease, color 0.1s ease;
+}
+.mode-button.active {
+  background: var(--accent);
+  color: white;
+}
+.mode-button:not(.active):hover {
+  background: var(--accent-soft);
+  color: var(--ink);
+}
